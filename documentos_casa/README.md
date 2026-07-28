@@ -9,6 +9,10 @@ Copia en esta carpeta los archivos originales del arquitecto:
 ## Referencia externa
 - LFM (empresa del papá) — prototipo Figma de branding:
   https://www.figma.com/proto/BBt266Ci5Fin4rWgZ2ZqPv/LFM-WEBSITE?node-id=2808-86
+  **VACÍO DE DATOS:** intento automatizado de acceso devolvió 403 Forbidden (requiere login). Ver nota en `/marketing/ESTRATEGIA_DE_MARCA.md`.
+
+## VACÍO DE DATOS (2026-07-28)
+Los 4 PDFs originales de Manuel Cervantes Estudio (`240612_Tasa_Wilson.pdf`, `240617_Tasa_Wilson_areas.pdf`, `240724_Tasa_Wilson.pdf`, `LUPINE_TRAIL.pdf`) **NO llegaron en el paquete subido a esta sesión** — solo este README con los datos clave ya extraídos en una conversación previa. Esta corrida del estudio de mercado usa esos datos clave (abajo) como fuente para la geometría/specs del sujeto, marcados como derivados de "planos de Manuel Cervantes Estudio, jul-2024" (fuente documental interna, no un link público). Si Pedro coloca los 4 PDFs originales en esta carpeta en una siguiente sesión, Claude Code debe reabrirlos y verificar/ampliar estos datos (áreas exactas por nivel, notas de renders, detalles constructivos adicionales).
 
 ## Datos clave extraídos (para no volver a abrir los PDFs)
 - Dirección: 6765 W Lupine Trail, Wilson, WY 83014 (Indian Paintbrush, 2.41 ac).
