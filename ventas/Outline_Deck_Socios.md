@@ -6,7 +6,7 @@
 
 2. **La visión** — 8 dueños, una casa entera de autor, experiencia de legado familiar. Foto/render hero de Manuel Cervantes Estudio.
 
-3. **El arquitecto** — Manuel Cervantes Estudio: cachet, obras relevantes, por qué este diseño es distinto a un condo de resort.
+3. **El arquitecto** — Manuel Cervantes Estudio: autor con reconocimiento internacional que sustenta la prima de diseño (no es adorno, es un activo). Credenciales verificables: **Emerging Voices** de la Architectural League de Nueva York (2015), **ganador del AR House Award 2024** (The Architectural Review), premio **Luis Barragán** (2013), miembro del Sistema Nacional de Creadores de Arte, obra en 4 continentes. Antecedente directo del formato: *Finestre Villas* (8 villas de playa de autor, Ixtapa). Contrastar con un condo de resort genérico. Fuentes en `/estudio_de_mercado` §17.
 
 4. **La casa** — 4,666 ft², 4 recámaras con tapanco, orientación norte, vistas al valle, terreno 2.41 ac en Indian Paintbrush. Renders/planos (colocar cuando lleguen los 4 PDFs — ver `/documentos_casa`).
 
