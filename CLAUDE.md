@@ -49,7 +49,7 @@ Vender una casa ultra high-end en Jackson Hole (Wilson, WY) en **8 fracciones** 
 
 ## 7.1 Entregables ya generados (jul-2026)
 - `/estudio_de_mercado/ESTUDIO_DE_MERCADO.md` — estudio extenso con >40 fuentes URL, comps ajustados, valuación 2 métodos, modelo fraccional, log de vacíos de datos.
-- `/estudio_de_mercado/Estudio_Mercado_Casa_Jackson.xlsx` — 12 pestañas, fórmulas reales, 4 gráficas.
+- `/estudio_de_mercado/Estudio_Mercado_Casa_Jackson.xlsx` — **17 pestañas** (v2 profesional): Portada, Índice, Resumen, Stakeholders, Manuel_Cervantes, Comps Vendidas/Activas/Ajustados, Terrenos, Valuación, Costo, Fraccional, Sensibilidad, Absorción, Perfil_Comprador, Fuentes, Vacíos. Fórmulas reales (108), 5 gráficas, 0 errores.
 - `/estudio_de_mercado/Estudio_Mercado_Casa_Jackson.pdf` (+ `.docx`) — reporte completo para leer.
 - `/ventas/One_Pager_Socios.pdf` y `/ventas/Outline_Deck_Socios.md`.
 - `/legal/CHECKLIST_LEGAL.md` — checklist sin iniciar trámites.

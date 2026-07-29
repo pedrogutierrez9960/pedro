@@ -17,7 +17,8 @@
 
 | Conclusión | Valor | Confianza |
 |---|---|---|
-| Valor whole-home defendible | **$7.0M piso / $8.5M–$8.9M base / $9.8M–$10.0M techo** | Media-Alta |
+| Valor whole-home defendible | **$7.0M piso / $8.5M–$8.9M base / $9.8M–$10.0M techo** | Alta (ahora anclado en 2 CIERRES confirmados de obra nueva en Wilson: $1,812 y $2,033/ft²) |
+| Prima de autor (Manuel Cervantes) | 10–20% — con evidencia (Emerging Voices NY, AR House Award 2024, Barragán) | Media-Alta (ver §17) |
 | Objetivo $9.6M ($2,057/ft²) | Agresivo para Wilson específicamente — empata con el comp de obra nueva más caro del submercado Wilson/Indian Paintbrush — pero MUY por debajo del techo que ya paga obra nueva en Teton Village/Skyline Ranch ($3,118–$4,004/ft²) | Media |
 | Comps de obra nueva en Wilson (confirmados) | $1,812–$2,033/ft² (2 comps, 2024) | Alta |
 | Techo real del condado para obra nueva (Teton Village/Skyline) | $3,118–$4,004/ft² — contexto, no aplica directo a Wilson | Media (fuentes vía snippet, no fetch directo) |
@@ -43,25 +44,30 @@
 
 > **Nota de confianza por nivel:** por la naturaleza non-disclosure de Wyoming, se organizan en 4 niveles de confianza decreciente. Los cálculos de valuación de la Sección 6 usan SOLO Nivel 1 y Nivel 2 (con corroboración cruzada); Nivel 3 y 4 se muestran por transparencia pero se excluyen de los promedios/medianas.
 
-### Nivel 1 — Cierre con precio (fuente directa, no confirmado como cierre exacto en todos los casos — Teton County no publica el HUD final)
+### Nivel 1 — Cierre CON PRECIO Y FECHA (mayor confianza — actualizado jul-2026)
+> **Actualización clave (sesión jul-2026):** tres comps que antes estaban como "lista no confirmada" ahora aparecen en portales con **fecha de cierre confirmada** — se promovieron a Nivel 1. Los dos más importantes son obra nueva de Wilson y son la base de la valuación.
+
 | Dirección | Submercado | Precio | Cierre | ft² | $/ft² | Rec/Baños | Lote (ac) | Año | Obra nueva | Fuente |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1525 S Thunder Rd | Wilson/West Bank | $24,900,000 | 9/9/2025 | 8,026 | $3,103 | 4/4.5 | 35.18 | N/D | N | [Redfin](https://www.redfin.com/WY/Wilson/1525-Thunder-Rd-83014/home/136189523) |
-| 3220 N Teton Pines Dr | Teton Pines | $9,495,000 (⚠️ conflicto: fuente previa reporta $10,950,000/5,387ft²/$2,033·ft² para la misma dirección — ambas cifras no reconciliadas) | 2024–25 | 4,851 | $1,957 | 4/6 | golf course | 2024 | **SÍ** | [CBMP](https://www.cbmp.com/homes/3220-N-TETON-PINES-Drive-Wilson/WY/83014/AGT-2592349-979556/index.html) |
+| **3220 Teton Pines Dr** | Teton Pines | **$10,950,000** ✅ reconciliado | **12/5/2025** | 5,387 | **$2,033** | 4/5.5 | golf course | 2024 | **SÍ (obra nueva)** | [Zillow/Homes.com sold 83014](https://www.zillow.com/wilson-wy-83014/sold/) |
+| **5075 W Eagle Rd** | Wilson | **$12,450,000** | **7/18/2025** ✅ | 6,869 | **$1,812** | 5/7 | N/D | 2024 | **SÍ (obra nueva)** | [Zillow/Homes.com sold 83014](https://www.zillow.com/wilson-wy-83014/sold/) |
 | 3355 S Fall Crk Rd | Fall Creek | $7,500,000 | 12/19/2024 | 9,636 | $778 | 7/7.5 | N/D | N/D | N | [Redfin](https://www.redfin.com/WY/Wilson/3355-S-Fall-Crk-Rd-83014/home/136193754) |
+| **1427 2nd St** | Wilson | $5,250,000 | **10/17/2025** ✅ | 3,731 | $1,407 | 5/4.5 | N/D | 1999 | N | [Zillow sold 83014](https://www.zillow.com/wilson-wy-83014/sold/) |
 | 2955 W John Dodge Rd | John Dodge | $6,495,000 | 12/4/2024 | 3,077 | $2,111 | 4/5 | 4.22 | N/D | N | [Redfin](https://www.redfin.com/WY/Wilson/2955-W-John-Dodge-Rd-83014/home/136196513) |
 | 3040 N Aspen Wood Ln | Teton Pines | $6,200,000 | 11/6/2024 | N/D | N/D | 3/3.5 | N/D | N/D | N/D | [Redfin](https://www.redfin.com/WY/Wilson/3040-N-Aspen-Wood-Ln-83014/home/136247960) |
 | 3690 W Highland Trl | Wilson (cerca Indian Paintbrush) | $4,000,000 | 5/15/2025 | 5,149 | $777 | 5/3.5 | 4.5 | 1998 | N | [Redfin](https://www.redfin.com/WY/Wilson/3690-W-Highland-Trl-83014/home/136194529) |
-| 3100 S Fall Rd Unit 1-1-A | Fall Creek (townhome, no casa aislada) | $1,950,000 | 8/5/2024 | 2,128 | $916 | 3/2.5 | N/D | N/D | N/D | [Redfin](https://www.redfin.com/WY/Wilson/3100-S-Fall-Creek-Rd-83014/unit-1-1-A/home/191540849) |
+| 3100 S Fall Rd Unit 1-1-A | Fall Creek (townhome) | $1,950,000 | 8/5/2024 | 2,128 | $916 | 3/2.5 | N/D | N/D | N/D | [Redfin](https://www.redfin.com/WY/Wilson/3100-S-Fall-Creek-Rd-83014/unit-1-1-A/home/191540849) |
+| 3705 Teton Dr Unit 914 | Teton Pines (condo) | ~$868,000 | 11/4/2025 | 776 | $1,119 | 1/1 | N/D | 1977 | N | [Zillow sold 83014](https://www.zillow.com/wilson-wy-83014/sold/) |
 
-### Nivel 2 — Investigación previa (skeleton), precio de lista reciente, no confirmado como cierre
+> **Nota sobre el conflicto de 3220 Teton Pines Dr:** una fuente previa (CBMP) reportaba $9,495,000 / 4,851 ft². La versión con **fecha de cierre confirmada (5-dic-2025)** en Zillow/Homes.com es $10,950,000 / 5,387 ft² / $2,033·ft². Se adopta esta última por tener fecha de cierre; se documenta la discrepancia de medición de ft².
+
+### Nivel 2 — Precio de lista reciente, no confirmado como cierre
 | Dirección | Precio | ft² | $/ft² | Rec/Baños | Año | Nota | Fuente |
 |---|---|---|---|---|---|---|---|
 | 6960 W Lupine Trail (mismo camino que el sujeto) | $4,999,777 (⚠️ ver cierre real 2020 abajo en Nivel 4: $3,125,000) | 3,932 | $1,272 | 5/3.5 | 1989 | | Homes.com vía JH Sotheby's, investigación previa 2025 |
 | 6740 W Lupine Trail | $1,850,000 | 1,076 | $1,719 | 3/2 | 1980 | | ídem |
 | 6450 W Heck of A Hill Rd | $3,900,000 | 3,029 | $1,288 | 4/3 | 1980 | | ídem |
-| 5075 W Eagle Rd | $12,450,000 | 6,869 | $1,812 | 5/7 | 2024 | **OBRA NUEVA** | ídem |
-| 1427 2nd St | $5,250,000 | 3,731 | $1,407 | 5/4.5 | 1999 | | ídem |
 
 ### Nivel 3 — Cierre confirmado (fecha), precio AMBIGUO/en conflicto entre fuentes (excluidos de cálculos)
 | Dirección | Cierre | Precio | ft² | Rec/Baños | Lote | Año | Fuente |
@@ -84,7 +90,7 @@
 | Dirección no revelada, Wilson 83014 | LISTADO, no cerrado | $20,750,000 asking | N/D | N/D | — | [Redfin MLS 25-1400](https://www.redfin.com/WY/Wilson/Undisclosed-address-83014/home/136245620) |
 | 6250 W Paintbrush Trl | LISTADO, no cerrado | $1,950,000 asking | 1,170 | $1,667 | — | [Redfin MLS 25-1597](https://www.redfin.com/WY/Wilson/6250-Paintbrush-Trl-83014/home/136263302) |
 
-**Total: 23 direcciones únicas investigadas con al menos precio parcial.** No se alcanzó el mínimo de 30 CERRADOS CONFIRMADOS por las razones estructurales del aviso metodológico (§0). Ver detalle en Vacíos de Datos.
+**Total: 24 direcciones únicas investigadas con al menos precio parcial; ahora ~10 con precio+fecha de cierre confirmados** (subió desde 7 en la pasada anterior, gracias a la promoción de 3220 Teton Pines, 5075 W Eagle y 1427 2nd St a Nivel 1). Sigue sin alcanzarse el mínimo de 30 CERRADOS CONFIRMADOS por la razón estructural del aviso metodológico (§0): Wyoming es non-disclosure. Ver detalle en Vacíos de Datos.
 
 ---
 
@@ -335,5 +341,53 @@ Ver `/modelo_financiero/SUPUESTOS_Y_MODELO.md` para el detalle de supuestos y la
 
 ---
 
-## 17. Caveats generales
-Comps y precios de fracciones de Four Seasons Residence Club son de lista/asking, no cierres confirmados. La prima de diseño de autor (10-20%) es un rango general de industria, no una cifra específica de Jackson Hole. El costo de construcción es un benchmark de mercado (±30%), no una cotización. Confirmar todo con MLS del Teton Board of REALTORS® y cotización real del GC antes de comprometer capital o presentar cifras finales a inversionistas. "Wilson" de otros estados (NC, CA, OK) fue descartado en todas las búsquedas.
+## 17. El arquitecto — Manuel Cervantes Estudio (sustento de la prima de autor)
+
+La prima de diseño de autor (10-20%) que usa la valuación (Sección 7, Método B) dejaba de ser un supuesto genérico. La investigación del perfil de Manuel Cervantes lo convierte en un ancla con **evidencia real** — aunque el % exacto capturable en Wilson específicamente sigue siendo un supuesto (ver Vacíos de Datos).
+
+Arquitecto mexicano (Universidad Anáhuac). Fundó CC Arquitectos en 2002, hoy **Manuel Cervantes Estudio** (CDMX). Obra en 4 continentes; **>22 premios nacionales e internacionales**.
+
+| Reconocimiento | Otorgante | Año | Relevancia |
+|---|---|---|---|
+| **Emerging Voices** | Architectural League of New York | 2015 | De los reconocimientos más prestigiosos para arquitectos en EEUU — cachet ante compradores US |
+| **AR House Award — GANADOR** | The Architectural Review | 2024 | Premio global de arquitectura residencial (casas post-huracán Acapulco, sistemas prefabricados) |
+| Panel de jueces AR House | The Architectural Review | 2025 | Reconocido como autoridad del gremio residencial |
+| **Premio Luis Barragán** | Colegio de Arquitectos CDMX | 2013 | Máximo reconocimiento gremial en México |
+| AR Emerging Architecture Award — finalista | The Architectural Review | 2014 | Trayectoria internacional temprana |
+| 1er lugar, XIX Bienal Panamericana | Bienal de Arquitectura de Quito | s/f | Proyecto Ecuestre |
+| Candidato Swiss Architectural Award | Swiss Architectural Award | 2021-2022 | Circuito europeo |
+| Miembro Sistema Nacional de Creadores | FONCA (México) | vigente | Estatus de creador reconocido por el Estado |
+
+**Obras notables:** Finestre Villas (8 villas de playa en Ixtapa Zihuatanejo — **análogo directo a Tasa Wilson**: producto residencial de lujo de autor, multi-unidad), Casa Avándaro, Equestrian Project, Casa Salazar, Casa Tepetate, El Mirador, casas post-huracán Kon-tigo (dominio de sistemas prefabricados/panel, relevante a la construcción SIP del sujeto).
+
+Fuentes: [Architectural League NY](https://archleague.org/manuel-cervantes-cespedes-cc-arquitectos/); [AR House 2024 ganadores](https://www.architectural-review.com/awards/ar-house/ar-house-2024-winners-revealed); [Swiss Architectural Award](https://swissarchitecturalaward.com/en/editions/2021-2022/candidates/profiles/manuel-cervantes/); [Museo Amparo](https://museoamparo.com/semblanzas/a/perfil/984/manuel-cervantes); [ArchDaily](https://www.archdaily.com/office/manuel-cervantes-estudio). **Nivel de confianza: Alta** para el pedigrí (premios verificables); **Media** para el % de prima capturable en Wilson.
+
+---
+
+## 18. Mapa de stakeholders del modelo de negocio
+
+Todos los actores cuyo alineamiento (o falta de él) determina el éxito del proyecto. Criticidad = qué tanto depende el proyecto de este actor.
+
+| Stakeholder | Rol / qué hace | Interés / motivación | Riesgo que representa | Criticidad |
+|---|---|---|---|---|
+| **Promotor / socios (Pedro)** | Dueños del terreno y del negocio; deciden pricing y estructura | Levantar capital vía fracciones + utilidad en fracciones retenidas | Sobrecosto de obra, absorción lenta, riesgo securities | MÁXIMA |
+| **Compradores fraccionales (8)** | Dueños 1/8; friends & family primero (HNW MX/internacional) | Uso / legado / experiencia (NO retorno) | Incumplimiento de depósito, disputa entre dueños | MÁXIMA |
+| **Pareja residente (hospitalidad)** | House/estate manager; vive en la guest house | Empleo estable + desempeño | Rotación, calidad inconsistente, tema ARU/ocupación | ALTA |
+| **Arquitecto — M. Cervantes Estudio** | Diseño, planos, D.R.O. | Honorarios + portafolio | Cambios de alcance, coordinación con GC local | ALTA |
+| **General Contractor (GC)** | Ejecución SIP + pilotes (por definir, 3 cotizaciones) | Contrato de obra + margen | Sobrecosto, retraso (ventana de nieve), cotización sin firmar | ALTA |
+| **Abogado (securities + RE WY)** | Estructura LLC, exención Reg D, opinión Howey (en pausa) | Honorarios + mitigar riesgo | Si la estructura no se valida, se frena todo el modelo | ALTA |
+| **Teton County (regulador)** | Zonificación, permisos, ARU, renta corta, lift station | Cumplimiento normativo | Negar/retrasar permisos | ALTA |
+| **SEC / regulador de valores** | Supervisa oferta de "securities" (riesgo Howey) | Protección al inversionista | Reclasificar la oferta como security sin exención | ALTA |
+| **Escrow / title company** | Custodia de depósitos, liberación por hitos | Comisión | Errores de custodia/liberación | MEDIA-ALTA |
+| **Indian Paintbrush HOA / agua** | CC&Rs y sistema de agua comunitario | Cumplimiento comunitario | Restricciones de uso/ocupación/nº de dueños | MEDIA-ALTA |
+| **Referencia de marca LFM (papá)** | Insumo de branding/experiencia | Legado familiar | Acceso bloqueado (Figma 403) | MEDIA |
+| **Prestamista puente (si aplica)** | Cubre el gap si 5 fracciones no alcanzan | Interés del préstamo | Costo financiero, garantías | MEDIA |
+| **Futuro dev web/software** | Sitio privado + software de control | Contrato de desarrollo | Fase posterior; dependencia de especificación | MEDIA |
+| **Broker/realtor (fase posterior)** | Acceso a MLS + distribución más allá de F&F | Comisión | Si se usa mal, activa "general solicitation" | MEDIA |
+
+**Lectura estratégica:** los dos actores de criticidad MÁXIMA (socios y compradores) están del lado de la demanda/capital; los cuellos de botella de criticidad ALTA son mayormente de ejecución y regulatorios (GC, abogado, Teton County, SEC). El proyecto no se frena por falta de producto o mercado — se frena por los gates de ejecución legal/constructiva. Priorizar cerrar esos gates (3 cotizaciones de GC, opinión de securities, factibilidad de permisos) antes de escalar la pre-venta.
+
+---
+
+## 19. Caveats generales
+Comps y precios de fracciones de Four Seasons Residence Club son de lista/asking, no cierres confirmados. La prima de diseño de autor (10-20%) es un rango general de industria calibrado con el pedigrí real del arquitecto (Sección 17), no una cifra específica de Jackson Hole. El costo de construcción es un benchmark de mercado (±30%), no una cotización. Confirmar todo con MLS del Teton Board of REALTORS® y cotización real del GC antes de comprometer capital o presentar cifras finales a inversionistas. "Wilson" de otros estados (NC, CA, OK) fue descartado en todas las búsquedas.
