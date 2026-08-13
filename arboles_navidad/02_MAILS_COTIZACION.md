@@ -1,5 +1,10 @@
 # 02 — Mails de cotización listos para enviar
 
+> ## 👉 LOS MAILS COMPLETOS, UNO POR PROVEEDOR, ESTÁN EN LA CARPETA [`mails/`](mails/)
+> Este archivo tiene las plantillas base. **La carpeta [`mails/`](mails/) tiene los 13 mails ya personalizados uno por uno** (con el nombre del contacto, el destinatario correcto y el argumento específico de cada granja), más los guiones de llamada para los que no tienen correo público.
+> - Empieza por [`mails/00_INDICE_Y_COMO_USAR.md`](mails/00_INDICE_Y_COMO_USAR.md)
+> - O agarra todo de un jalón en [`mails/TODOS_LOS_MAILS.txt`](mails/TODOS_LOS_MAILS.txt)
+
 > Copia, personaliza los campos `[...]` y envía. El mail principal va en inglés (idioma de trabajo de las granjas); hay versión en español para Guerrero Farms. Después del mail, **llama por teléfono en 48h** — así operan los mayoristas de árboles.
 
 ## Qué está pidiendo el mail (para que sepas negociar)

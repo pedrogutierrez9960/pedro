@@ -16,7 +16,8 @@ Proveeduría histórica: Central de Abasto CDMX (proveedora que trae árboles de
 | Archivo | Contenido |
 |---|---|
 | [`01_PROVEEDORES_OREGON.md`](01_PROVEEDORES_OREGON.md) | 13 proveedores mayoristas de Noble fir en Oregón con teléfonos, mails y notas de quién ya exporta a México |
-| [`02_MAILS_COTIZACION.md`](02_MAILS_COTIZACION.md) | Mails listos para enviar (inglés + español) pidiendo cotización FOB y flete puerta a puerta a CDMX |
+| [`02_MAILS_COTIZACION.md`](02_MAILS_COTIZACION.md) | Plantillas base de los mails de cotización |
+| 📧 [**`mails/`**](mails/) | **Los 13 mails completos, uno por proveedor**, ya personalizados con nombre del contacto y argumento específico + guiones de llamada. Todo junto en [`mails/TODOS_LOS_MAILS.txt`](mails/TODOS_LOS_MAILS.txt) |
 | [`03_IMPORTACION_Y_LOGISTICA.md`](03_IMPORTACION_Y_LOGISTICA.md) | Todo el proceso legal/logístico: NOM-013-SEMARNAT-2020, fracción arancelaria, IVA, aduanas autorizadas, flete, capacidad de tráiler, cronograma |
 | [`04_CANALES_DE_VENTA.md`](04_CANALES_DE_VENTA.md) | 10 canales de venta con estrategia, precios sugeridos y estructura de comisiones para la red de vendedores |
 | [`05_MARKETING_E_INFLUENCERS.md`](05_MARKETING_E_INFLUENCERS.md) | Instagram, sitio web, influencers (a quién buscar y cómo pagarles), campaña por fases |
